@@ -33,6 +33,8 @@ python3 -m venv .venv && .venv/bin/pip install segno zxing-cpp pillow   # once
 cd tools && npm install && node shoot.mjs && cd .. && .venv/bin/python tools/verify.py
 ```
 
+After publishing, `node tools/live.mjs` repeats the essentials on https://debjyoti.org/card/ itself (every code, and offline after one visit); decode its screenshots in `tools/shots/live/` the same way.
+
 `shoot.mjs` renders the card in WebKit (iPhone SE to Pro Max, portrait and landscape, light and dark) and Chromium (Pixel 7). It taps, swipes, uses the keyboard, goes offline and reloads, and checks that nothing scrolls. `verify.py` decodes the code in every screenshot, as shown, shrunk to a third and blurred.
 
 ## Publishing
