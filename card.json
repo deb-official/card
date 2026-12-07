@@ -1,0 +1,25 @@
+{
+  "name": "Debjyoti Saha Roy",
+  "role": "PhD candidate · Northeastern University",
+  "line": "I study how language models choose a few right answers from thousands of candidates, and how to teach smaller models where to look.",
+  "rows": [
+    [
+      { "key": "linkedin", "label": "LinkedIn", "title": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/debjyotisaharoy" },
+      { "key": "contact",  "label": "Contact",  "title": "Save my contact", "icon": "contact", "note": "Name, emails, website, LinkedIn",
+        "vcard": {
+          "family": "Saha Roy", "given": "Debjyoti",
+          "org": "Northeastern University", "title": "PhD candidate",
+          "emails": [["WORK", "saharoy.d@northeastern.edu"], ["HOME", "debjyoti.saharoy@gmail.com"]],
+          "urls": ["https://debjyoti.org/", "https://www.linkedin.com/in/debjyotisaharoy"]
+        } },
+      { "key": "x",        "label": "X",        "title": "X · @debjyotisaharoy", "icon": "x",        "url": "https://x.com/debjyotisaharoy" },
+      { "key": "website",  "label": "Website",  "title": "Website",  "icon": "globe",    "url": "https://debjyoti.org/" },
+      { "key": "github",   "label": "GitHub",   "title": "GitHub",   "icon": "github",   "url": "https://github.com/deb-official" }
+    ],
+    [
+      { "key": "plant",        "label": "PLANT",        "title": "PLANT · NeurIPS 2026", "icon": "leaf",   "url": "https://debjyoti.org/plant/" },
+      { "key": "plant-code",   "label": "PLANT code",   "title": "PLANT code",           "icon": "code",   "url": "https://github.com/deb-official/plant" },
+      { "key": "mistill-code", "label": "MISTILL code", "title": "MISTILL code",         "icon": "code",   "url": "https://github.com/deb-official/mistill" }
+    ]
+  ]
+}

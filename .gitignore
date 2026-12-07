@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+tools/node_modules/
+tools/shots/
+tools/expected.json
+.DS_Store
