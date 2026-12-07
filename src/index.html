@@ -24,7 +24,11 @@
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="preload" href="fonts/fraunces-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <script>document.documentElement.className = 'js';</script>
+  <script>
+    // Offline use needs a secure page: move http:// to https:// at once (GitHub's own redirect can lag).
+    if (location.protocol === 'http:' && !/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) location.replace('https:' + location.href.slice(5));
+    document.documentElement.className = 'js';
+  </script>
   <style>
     @font-face { font-family: "Fraunces"; src: url("fonts/fraunces-latin-normal.woff2") format("woff2"); font-weight: 300 700; font-style: normal; font-display: swap; }
     @font-face { font-family: "Inter"; src: url("fonts/inter-latin-normal.woff2") format("woff2"); font-weight: 400 700; font-style: normal; font-display: swap; }
